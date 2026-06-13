@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "T1D Yanında Olsun",
+    "slug": "t1d-yaninda-olsun",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alihan.t1dyaninda"
+    },
+    "android": {
+      "package": "com.alihan.t1dyaninda",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e16174f3-229a-42bf-9326-ed9a84025ac4"
+      }
+    }
+  }
+}
